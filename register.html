@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+</head>
+<body>
+    <h2>Register Form</h2>
+    <form action="login.html">
+
+     <input type="text" placeholder="Enter Name" name="name" required/>
+        <input type="email" placeholder="Enter Email" name="email" required/><br>
+        <input type="password" placeholder="Enter password" name="password" required/><br>
+        <div>
+           <input type="radio" value ="male" id="gmale" name="gender">
+           <label for="gmale">Male</label>
+           <input type="radio" value ="female" id="gfemale" name="gender">
+           <label for="gfemale">Female</label>
+
+        </div>
+        <div>
+          <input type="checkbox">10th
+          <input type="checkbox">Intermediate
+          <input type="checkbox">Diploma
+          <input type="checkbox">B.Tech
+
+        </div>
+        <div>
+            <select>
+                <option value="">Select your city</option>
+                <option value="hyderabad">Hyderabad</option>
+                <option value="chennai">Chennai</option>
+                <option value="Andhra">Andhra</option>
+            </select>
+        </div>
+        <div>
+            <label for="">DOB</label>
+            <input type="date"/>
+        </div>
+        <div>
+            <textarea></textarea>
+        </div>
+        <div>
+            <label for="">Upload profile picture</label>
+            <input type="file"/>
+        </div>
+       <button type="submit">Register</button>
+
+</form>
+
+<br>
+
+Already have an account?  
+<a href="login.html">Login</a>
+</body>
+</html>
